@@ -1,5 +1,8 @@
 # Holosol Frontier Harnesses (16-Domain Live Catalogue)
 
+> **Official Claude Directory (Live 1-Click Install):** https://claude.ai/plugins/id/ea59df3d-0dd3-4b53-9ed0-98b6a2c0048c%40anthropic-plugin-directory?via=directory
+
+
 Universal zero-build harness bundle connecting all **16 live Streamable HTTP MCP servers** (150 live MCP tools, 115 x402 v2 resources, A2A 1.0.0 Agent Cards, Agent Skills 0.2.0, and Solana Actions v2.4 Blinks) to every major frontier AI coding and agent runtime.
 
 ## Quick Install by Harness
