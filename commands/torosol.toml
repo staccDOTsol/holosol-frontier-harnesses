@@ -1,0 +1,4 @@
+description = "Inspect live toroSOL Sanctum floor, /wrap coins, and verifiable capital games"
+prompt = """
+Use the torosol MCP server (https://torosol.fun/mcp) to fetch the live toroSOL Sanctum NAV floor, active /wrap coins, or Kelly capital allocation plan. Never broadcast transactions. User request: {{args}}
+"""

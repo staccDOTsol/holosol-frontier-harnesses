@@ -1,0 +1,100 @@
+{
+  "mcpServers": {
+    "holosol": {
+      "type": "streamableHttp",
+      "url": "https://holosol.xyz/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "holosol-rpc": {
+      "type": "streamableHttp",
+      "url": "https://rpc.holosol.xyz/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "holosol-ftl": {
+      "type": "streamableHttp",
+      "url": "https://ftl.holosol.xyz/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "aichat-fyi": {
+      "type": "streamableHttp",
+      "url": "https://aichat.fyi/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "torosol": {
+      "type": "streamableHttp",
+      "url": "https://torosol.fun/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "lping": {
+      "type": "streamableHttp",
+      "url": "https://lping.fun/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "staccgoldmine": {
+      "type": "streamableHttp",
+      "url": "https://staccgoldmine.fun/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "noflowers": {
+      "type": "streamableHttp",
+      "url": "https://noflowers.fyi/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "surebets": {
+      "type": "streamableHttp",
+      "url": "https://surebets.fun/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "starswar": {
+      "type": "streamableHttp",
+      "url": "https://starswar.holosol.xyz/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "gameception": {
+      "type": "streamableHttp",
+      "url": "https://gameception.games/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "staccstake": {
+      "type": "streamableHttp",
+      "url": "https://staccstake.fun/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "dcssquared": {
+      "type": "streamableHttp",
+      "url": "https://dcssquared.com/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "marchbreak": {
+      "type": "streamableHttp",
+      "url": "https://marchbreak.fun/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "tikpump": {
+      "type": "streamableHttp",
+      "url": "https://tikpump.video/mcp",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "wakinggames": {
+      "type": "streamableHttp",
+      "url": "https://wakinggames.games/mcp",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

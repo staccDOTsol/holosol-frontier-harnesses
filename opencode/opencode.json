@@ -1,0 +1,85 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "holosol": {
+      "type": "remote",
+      "url": "https://holosol.xyz/mcp",
+      "enabled": true
+    },
+    "holosol-rpc": {
+      "type": "remote",
+      "url": "https://rpc.holosol.xyz/mcp",
+      "enabled": true
+    },
+    "holosol-ftl": {
+      "type": "remote",
+      "url": "https://ftl.holosol.xyz/mcp",
+      "enabled": true
+    },
+    "aichat-fyi": {
+      "type": "remote",
+      "url": "https://aichat.fyi/mcp",
+      "enabled": true
+    },
+    "torosol": {
+      "type": "remote",
+      "url": "https://torosol.fun/mcp",
+      "enabled": true
+    },
+    "lping": {
+      "type": "remote",
+      "url": "https://lping.fun/mcp",
+      "enabled": true
+    },
+    "staccgoldmine": {
+      "type": "remote",
+      "url": "https://staccgoldmine.fun/mcp",
+      "enabled": true
+    },
+    "noflowers": {
+      "type": "remote",
+      "url": "https://noflowers.fyi/mcp",
+      "enabled": true
+    },
+    "surebets": {
+      "type": "remote",
+      "url": "https://surebets.fun/mcp",
+      "enabled": true
+    },
+    "starswar": {
+      "type": "remote",
+      "url": "https://starswar.holosol.xyz/mcp",
+      "enabled": true
+    },
+    "gameception": {
+      "type": "remote",
+      "url": "https://gameception.games/mcp",
+      "enabled": true
+    },
+    "staccstake": {
+      "type": "remote",
+      "url": "https://staccstake.fun/mcp",
+      "enabled": true
+    },
+    "dcssquared": {
+      "type": "remote",
+      "url": "https://dcssquared.com/mcp",
+      "enabled": true
+    },
+    "marchbreak": {
+      "type": "remote",
+      "url": "https://marchbreak.fun/mcp",
+      "enabled": true
+    },
+    "tikpump": {
+      "type": "remote",
+      "url": "https://tikpump.video/mcp",
+      "enabled": true
+    },
+    "wakinggames": {
+      "type": "remote",
+      "url": "https://wakinggames.games/mcp",
+      "enabled": true
+    }
+  }
+}

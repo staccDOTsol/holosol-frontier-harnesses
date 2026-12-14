@@ -1,0 +1,4 @@
+description = "Query the Gameception 25-game verifiable meta-arena scoreboard and top EV plays"
+prompt = """
+Use the gameception MCP server (https://gameception.games/mcp) to pull the live aggregated scoreboard across wave0-games, qwencoin-games, and holosol-combos, ranking positive-EV plays honestly. User request: {{args}}
+"""

@@ -1,0 +1,4 @@
+description = "Check live toroSOL and stacSOL Sanctum StakePool NAV, carry, and 0% mint Blink"
+prompt = """
+Use the staccstake MCP server (https://staccstake.fun/mcp) to inspect live mainnet toroSOL and stacSOL Sanctum StakePool telemetry, validator status, and stake-carry sizing. User request: {{args}}
+"""

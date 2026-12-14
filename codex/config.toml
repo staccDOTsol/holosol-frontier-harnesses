@@ -1,0 +1,50 @@
+# OpenAI Codex CLI MCP configuration for the 16-domain Holosol Frontier Catalogue
+# Copy or merge into ~/.codex/config.toml
+
+[mcp_servers.holosol]
+url = "https://holosol.xyz/mcp"
+
+[mcp_servers.holosol-rpc]
+url = "https://rpc.holosol.xyz/mcp"
+
+[mcp_servers.holosol-ftl]
+url = "https://ftl.holosol.xyz/mcp"
+
+[mcp_servers.aichat-fyi]
+url = "https://aichat.fyi/mcp"
+
+[mcp_servers.torosol]
+url = "https://torosol.fun/mcp"
+
+[mcp_servers.lping]
+url = "https://lping.fun/mcp"
+
+[mcp_servers.staccgoldmine]
+url = "https://staccgoldmine.fun/mcp"
+
+[mcp_servers.noflowers]
+url = "https://noflowers.fyi/mcp"
+
+[mcp_servers.surebets]
+url = "https://surebets.fun/mcp"
+
+[mcp_servers.starswar]
+url = "https://starswar.holosol.xyz/mcp"
+
+[mcp_servers.gameception]
+url = "https://gameception.games/mcp"
+
+[mcp_servers.staccstake]
+url = "https://staccstake.fun/mcp"
+
+[mcp_servers.dcssquared]
+url = "https://dcssquared.com/mcp"
+
+[mcp_servers.marchbreak]
+url = "https://marchbreak.fun/mcp"
+
+[mcp_servers.tikpump]
+url = "https://tikpump.video/mcp"
+
+[mcp_servers.wakinggames]
+url = "https://wakinggames.games/mcp"

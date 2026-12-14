@@ -1,0 +1,4 @@
+description = "Scan hot Solana liquidity pools and build atomic FTL multi-DEX recipes"
+prompt = """
+Use the holosol-ftl MCP server (https://ftl.holosol.xyz/mcp) to inspect hot Solana pools, intercompose recipes, or unsigned atomic LP combo quotes. User request: {{args}}
+"""

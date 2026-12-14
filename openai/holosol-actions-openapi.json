@@ -1,0 +1,169 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Holosol Frontier Multi-Domain Public Actions API",
+    "version": "1.0.0",
+    "description": "Ready-to-import OpenAPI 3.1.0 schema for ChatGPT Actions and OpenAI agent connectors covering live Holosol SuperRPC status, pricing, verified x402 game scoreboards, toroSOL and stacSOL staking telemetry, and B2B forensic/systems endpoints."
+  },
+  "servers": [
+    {
+      "url": "https://holosol.xyz",
+      "description": "Holosol Apex Gateway"
+    }
+  ],
+  "paths": {
+    "/x402/pricing": {
+      "get": {
+        "operationId": "getHolosolPricing",
+        "summary": "Fetch live Holosol 14-chain SuperRPC pricing, prepaid packs, and x402 rails",
+        "responses": {
+          "200": {
+            "description": "Live pricing JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/x402/arena": {
+      "get": {
+        "operationId": "getHolosolArena",
+        "summary": "Fetch live Holosol verifiable arena state across sibling game workers",
+        "responses": {
+          "200": {
+            "description": "Live arena JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pulse/api/state": {
+      "get": {
+        "operationId": "getHolosolPulseState",
+        "summary": "Fetch live Solana slot, toroSOL NAV, xSOL floor, and RPC throughput snapshot",
+        "responses": {
+          "200": {
+            "description": "Live telemetry JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/combos/api/x402/combos": {
+      "get": {
+        "operationId": "listHolosolCombos",
+        "summary": "List live playable atomic Solana multi-protocol combos with verified EV bps",
+        "responses": {
+          "200": {
+            "description": "Combos JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/stripe/checkout": {
+      "post": {
+        "operationId": "createPrepaidPackCheckout",
+        "summary": "Create a live Stripe Checkout session for a Holosol prepaid API credit pack ($1/$9/$29/$99)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "pack"
+                ],
+                "properties": {
+                  "pack": {
+                    "type": "string",
+                    "enum": [
+                      "try",
+                      "starter",
+                      "pro",
+                      "scale"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Stripe Checkout session URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid pack selection"
+          }
+        }
+      }
+    },
+    "/.well-known/x402.json": {
+      "get": {
+        "operationId": "getHolosolX402Manifest",
+        "summary": "Fetch Holosol x402 v2 payment discovery manifest",
+        "responses": {
+          "200": {
+            "description": "x402 manifest JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/agent-card.json": {
+      "get": {
+        "operationId": "getHolosolAgentCard",
+        "summary": "Fetch Holosol A2A v1.0.0 Agent Card",
+        "responses": {
+          "200": {
+            "description": "A2A Agent Card JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+description = "Query structured Solana forensic trace evidence tables on marchbreak.fun"
+prompt = """
+Use the marchbreak MCP server (https://marchbreak.fun/mcp) to query measured Solana trace evidence tables and return verifiable citations. User request: {{args}}
+"""

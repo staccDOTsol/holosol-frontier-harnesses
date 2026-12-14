@@ -1,0 +1,4 @@
+description = "Query Holosol 14-chain SuperRPC status, pricing, and live slot telemetry"
+prompt = """
+Use the holosol MCP server (https://holosol.xyz/mcp) to inspect live 14-chain SuperRPC telemetry, pricing packs, or execute the user's requested RPC lookup. User request: {{args}}
+"""

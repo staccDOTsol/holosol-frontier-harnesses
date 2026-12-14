@@ -1,0 +1,4 @@
+description = "Interact with the Waking Games Zoo diploid Mendelian creature hatchery and duel arena"
+prompt = """
+Use the wakinggames MCP server (https://wakinggames.games/mcp) to inspect creatures, lineage, leaderboard stats, or run verifiable hatchery and duel actions. User request: {{args}}
+"""

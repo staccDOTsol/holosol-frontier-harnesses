@@ -1,0 +1,68 @@
+{
+  "mcpServers": {
+    "holosol": {
+      "url": "https://holosol.xyz/mcp",
+      "disabled": false
+    },
+    "holosol-rpc": {
+      "url": "https://rpc.holosol.xyz/mcp",
+      "disabled": false
+    },
+    "holosol-ftl": {
+      "url": "https://ftl.holosol.xyz/mcp",
+      "disabled": false
+    },
+    "aichat-fyi": {
+      "url": "https://aichat.fyi/mcp",
+      "disabled": false
+    },
+    "torosol": {
+      "url": "https://torosol.fun/mcp",
+      "disabled": false
+    },
+    "lping": {
+      "url": "https://lping.fun/mcp",
+      "disabled": false
+    },
+    "staccgoldmine": {
+      "url": "https://staccgoldmine.fun/mcp",
+      "disabled": false
+    },
+    "noflowers": {
+      "url": "https://noflowers.fyi/mcp",
+      "disabled": false
+    },
+    "surebets": {
+      "url": "https://surebets.fun/mcp",
+      "disabled": false
+    },
+    "starswar": {
+      "url": "https://starswar.holosol.xyz/mcp",
+      "disabled": false
+    },
+    "gameception": {
+      "url": "https://gameception.games/mcp",
+      "disabled": false
+    },
+    "staccstake": {
+      "url": "https://staccstake.fun/mcp",
+      "disabled": false
+    },
+    "dcssquared": {
+      "url": "https://dcssquared.com/mcp",
+      "disabled": false
+    },
+    "marchbreak": {
+      "url": "https://marchbreak.fun/mcp",
+      "disabled": false
+    },
+    "tikpump": {
+      "url": "https://tikpump.video/mcp",
+      "disabled": false
+    },
+    "wakinggames": {
+      "url": "https://wakinggames.games/mcp",
+      "disabled": false
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "holosol-frontier-catalogue",
+  "displayName": "Holosol 16-Domain Frontier Catalogue",
+  "version": "1.0.0",
+  "description": "Connects all 16 live Holosol, aichat.fyi, toroSOL, FTL, LP Gobbler, staccstake, DCS^2, Gameception, TikPump, March Break, and Waking Games MCP servers and skills in one bundle.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Fetch live toroSOL NAV floor and stacSOL Sanctum pool backing across staccstake and torosol",
+    "List the top positive-EV verifiable games on Gameception and hot Solana pools on FTL",
+    "Inspect live 14-chain Holosol SuperRPC telemetry and available models on aichat.fyi"
+  ],
+  "author": {
+    "name": "Holosol / Dunn Creative Services",
+    "url": "https://holosol.xyz"
+  },
+  "homepage": "https://holosol.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/staccDOTsol/holosol-frontier-harnesses"
+  }
+}

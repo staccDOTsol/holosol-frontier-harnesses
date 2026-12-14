@@ -1,0 +1,4 @@
+description = "Inspect live TikPump Solana launch velocity feed and Crystal Plum AI trend clips"
+prompt = """
+Use the tikpump MCP server (https://tikpump.video/mcp) to inspect live Solana launch momentum, trend velocity scores, and unsigned Blink entry quotes. User request: {{args}}
+"""

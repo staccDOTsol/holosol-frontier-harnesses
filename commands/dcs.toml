@@ -1,0 +1,4 @@
+description = "Run Dunn Creative Services B2B Lean 4 formal audit triage or systems scope lookup"
+prompt = """
+Use the dcssquared MCP server (https://dcssquared.com/mcp) to inspect B2B systems engineering, ML quantization, Lean 4 formal verification proofs, or run automated audit triage. User request: {{args}}
+"""

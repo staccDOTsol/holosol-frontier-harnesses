@@ -1,0 +1,4 @@
+description = "Run inference or list live models on aichat.fyi ($0.0001 x402 or Holosol key)"
+prompt = """
+Use the aichat-fyi MCP server (https://aichat.fyi/mcp) to list live models or run OpenAI/Anthropic compatible chat completion for the user request: {{args}}
+"""

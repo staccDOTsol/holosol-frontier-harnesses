@@ -1,0 +1,52 @@
+name: "Holosol Frontier 16-Domain Catalogue"
+version: "1.0.0"
+schema: v1
+mcpServers:
+  - name: "holosol"
+    type: streamable-http
+    url: "https://holosol.xyz/mcp"
+  - name: "holosol-rpc"
+    type: streamable-http
+    url: "https://rpc.holosol.xyz/mcp"
+  - name: "holosol-ftl"
+    type: streamable-http
+    url: "https://ftl.holosol.xyz/mcp"
+  - name: "aichat-fyi"
+    type: streamable-http
+    url: "https://aichat.fyi/mcp"
+  - name: "torosol"
+    type: streamable-http
+    url: "https://torosol.fun/mcp"
+  - name: "lping"
+    type: streamable-http
+    url: "https://lping.fun/mcp"
+  - name: "staccgoldmine"
+    type: streamable-http
+    url: "https://staccgoldmine.fun/mcp"
+  - name: "noflowers"
+    type: streamable-http
+    url: "https://noflowers.fyi/mcp"
+  - name: "surebets"
+    type: streamable-http
+    url: "https://surebets.fun/mcp"
+  - name: "starswar"
+    type: streamable-http
+    url: "https://starswar.holosol.xyz/mcp"
+  - name: "gameception"
+    type: streamable-http
+    url: "https://gameception.games/mcp"
+  - name: "staccstake"
+    type: streamable-http
+    url: "https://staccstake.fun/mcp"
+  - name: "dcssquared"
+    type: streamable-http
+    url: "https://dcssquared.com/mcp"
+  - name: "marchbreak"
+    type: streamable-http
+    url: "https://marchbreak.fun/mcp"
+  - name: "tikpump"
+    type: streamable-http
+    url: "https://tikpump.video/mcp"
+  - name: "wakinggames"
+    type: streamable-http
+    url: "https://wakinggames.games/mcp"

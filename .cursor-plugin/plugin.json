@@ -1,0 +1,11 @@
+{
+  "name": "holosol-frontier-harnesses",
+  "displayName": "Holosol 16-Domain Frontier Catalogue",
+  "version": "1.0.0",
+  "description": "All 16 live Holosol, aichat.fyi, toroSOL, FTL, LP Gobbler, staccstake, DCS^2, Gameception, TikPump, March Break, and Waking Games MCP servers and agent rules.",
+  "author": "Holosol / Dunn Creative Services",
+  "homepage": "https://holosol.xyz",
+  "repository": "https://github.com/staccDOTsol/holosol-frontier-harnesses",
+  "mcp": ".cursor/mcp.json",
+  "rules": ".cursor/rules"
+}
