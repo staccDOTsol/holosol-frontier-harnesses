@@ -77,3 +77,9 @@ Copy `antigravity-plugin/` into `~/.gemini/config/plugins/holosol-frontier-catal
 - **Non-custodial DeFi**: Every Solana or EVM action returns an unsigned transaction for explicit user wallet approval. No harness server holds user private keys or broadcasts user transactions autonomously.
 - **Verifiable on-chain math**: Paid x402 v2 endpoints settle via standard on-chain USDC/USDt0 rails (`/.well-known/x402.json`) and return deterministic `verifyCurl` commands for independent verification.
 - **License**: MIT (`LICENSE`).
+
+## Privacy Policy and Support
+
+- Privacy Policy: https://holosol.xyz/privacy
+- Support and Issues: https://github.com/staccDOTsol/holosol-frontier-harnesses/issues
+- Publisher: Dunn Creative Services (https://dcssquared.com)
