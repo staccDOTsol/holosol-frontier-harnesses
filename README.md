@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 # Holosol Frontier Harnesses (16-Domain Live Catalogue)
 
 > **Official Claude Directory (Live 1-Click Install):** https://claude.ai/plugins/id/ea59df3d-0dd3-4b53-9ed0-98b6a2c0048c%40anthropic-plugin-directory?via=directory
